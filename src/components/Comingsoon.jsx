@@ -1,0 +1,17 @@
+import SideBar from "../components/SideBar/SideBar";
+import NavBar from "./Navbar/NavBar";
+import Popup from "./Popup/Popup";
+
+const Comingsoon = () => {
+  return (
+    <div
+      style={{ height: "100vh", width: "100vw", backgroundColor: "#191919" }}
+    >
+      <SideBar />
+      <Popup />
+      <NavBar />
+    </div>
+  );
+};
+
+export default Comingsoon;
